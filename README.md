@@ -1,4 +1,4 @@
-# Alurion Music
+# Sol Music
 
 TBA
 
