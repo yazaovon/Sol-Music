@@ -1,7 +1,7 @@
-# Sol Music
+# Sol Music - Your Alternative Media PLayer
 
-TBA
+# Work In Progress 
 
-lal
+# Contact me https://yazaovon.github.io
 
-contact me for progress https://yazaovon.github.io
+lol
