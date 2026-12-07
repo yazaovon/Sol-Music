@@ -17,7 +17,7 @@ TBA
 - 🎶 Support for various audio formats
 - 🖥️ Modern WinUI 3-inspired interface
 - ☁️ Integration with self-hosted media servers:
-  - Navidrome
+  - Navidrome / Subsonic
   - Jellyfin
 - 🔌 Future support for **BYOS (Bring Your Own Sources)**
 - 🚀 Lightweight and user-friendly
@@ -60,6 +60,7 @@ This repository is protected under the **GPL v3 License**.
 ## ⚠️ Project Status
 
 Sol Music is currently under active development. Features, platform support, and integrations may change as development progresses.
+Contact https://yazaovon.github.io
 
 ---
 
