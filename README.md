@@ -1,4 +1,5 @@
 # 🎵 Sol Music - Your Alternative Media Player
+## Starting at Q1 and Q2 of 2027 
 
 **Made by Yazao**
 
